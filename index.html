@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Assignment</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            padding: 25px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #7c3aed;
+        }
+
+        .result {
+            margin-top: 15px;
+            padding: 12px;
+            background: #0f172a;
+            border-radius: 8px;
+            color: #4ade80;
+            min-height: 45px;
+            white-space: pre-line;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>JavaScript Assignment</h1>
+        <p>10 Questions | Interactive Practice</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Q1. Alert</h2>
+            <button onclick="q1()">Run Q1</button>
+            <div class="result" id="result1">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q2. Alert with Variable</h2>
+            <button onclick="q2()">Run Q2</button>
+            <div class="result" id="result2">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q3. var</h2>
+            <button onclick="q3()">Run Q3</button>
+            <div class="result" id="result3">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q4. let</h2>
+            <button onclick="q4()">Run Q4</button>
+            <div class="result" id="result4">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q5. const</h2>
+            <button onclick="q5()">Run Q5</button>
+            <div class="result" id="result5">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q6. Prompt</h2>
+            <button onclick="q6()">Run Q6</button>
+            <div class="result" id="result6">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q7. Prompt with Numbers</h2>
+            <button onclick="q7()">Run Q7</button>
+            <div class="result" id="result7">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q8. Arithmetic Operators</h2>
+            <button onclick="q8()">Run Q8</button>
+            <div class="result" id="result8">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q9. Modulus Operator</h2>
+            <button onclick="q9()">Run Q9</button>
+            <div class="result" id="result9">Result here...</div>
+        </div>
+
+        <div class="card">
+            <h2>Q10. Mini Calculator</h2>
+            <button onclick="q10()">Run Q10</button>
+            <div class="result" id="result10">Result here...</div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>JavaScript Assignment | Happy Coding!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
